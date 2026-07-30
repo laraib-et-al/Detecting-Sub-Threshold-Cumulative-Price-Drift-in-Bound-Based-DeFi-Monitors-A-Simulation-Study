@@ -1,0 +1,4 @@
+W,theta_evade,steps_sustained,cumulative_distortion_x,detection_rate_pct,n_trials
+10,1.0503,30,4.36,0.0,500
+20,1.0146,60,2.38,0.0,500
+30,1.0029,90,1.30,0.0,500

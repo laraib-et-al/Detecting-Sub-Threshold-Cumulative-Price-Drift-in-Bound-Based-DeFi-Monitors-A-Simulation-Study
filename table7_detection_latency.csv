@@ -1,0 +1,4 @@
+theta,detected_of_500,mean_latency_steps,min_latency_steps,max_latency_steps,W,eps_cum
+1.15,500,5.0,5,5,10,2.0
+1.20,500,4.0,4,4,10,2.0
+1.25,500,4.0,4,4,10,2.0

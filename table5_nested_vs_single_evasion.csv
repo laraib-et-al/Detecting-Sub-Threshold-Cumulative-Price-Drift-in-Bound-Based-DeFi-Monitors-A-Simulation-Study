@@ -1,0 +1,6 @@
+target_window,theta_evade,steps_sustained,mean_cumulative_drift_x,single_level_detect_pct,nested_detect_pct,n_trials,note
+10,1.0503,40,7.13,0.0,100.0,500,
+20,1.0146,80,3.18,0.0,100.0,500,
+30,1.0029,120,1.42,0.0,0.0,500,theta_evade<1: not a real attack at this row
+60,0.9914,240,0.13,0.0,0.0,500,theta_evade<1: not a real attack at this row
+90,0.9876,360,0.01,0.0,0.0,500,theta_evade<1: not a real attack at this row
